@@ -1,0 +1,20 @@
+<?php
+
+namespace App\Models;
+
+use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Model;
+
+class RekamMedis extends Model
+{
+    use HasFactory;
+
+    protected $fillable = [
+        'no_rm',
+        'nama_pasien',
+        'tanggal_lahir',
+        'jenis_kelamin',
+        'keluhan_utama',
+        'riwayat_penyakit'
+    ];
+}
